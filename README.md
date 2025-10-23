@@ -1,15 +1,8 @@
-# nitro-workflow-reprod
+thank you for taking the time to look at this
 
-To install dependencies:
-
-```bash
+```
 bun install
+bun dev
 ```
 
-To run:
-
-```bash
-bun run index.ts
-```
-
-This project was created using `bun init` in bun v1.3.1. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+http://localhost:3000/workflow to test and see logs in console
